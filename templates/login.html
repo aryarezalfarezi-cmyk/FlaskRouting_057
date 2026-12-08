@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Sapaan</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="card">
+            <div class="icon">👋</div>
+
+            <h1>Halo, Selamat Datang!</h1>
+
+            <p>
+                Selamat datang di halaman web Flask.
+                Semoga harimu menyenangkan!
+            </p>
+
+            <button onclick="sayHello()">Klik Saya</button>
+
+            <p class="footer">Dibuat menggunakan Python Flask</p>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='hello.js') }}"></script>
+
+</body>
+
+</html>
